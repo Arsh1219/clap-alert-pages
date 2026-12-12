@@ -55,13 +55,14 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 3px solid #E8336A;
 <header><nav><a href="privacy" aria-current="page">Privacy</a><a href="terms">Terms</a><a href="support">Support</a></nav></header>
 <main>
 <h1>Privacy Policy for Clap Alert</h1>
-<p><strong>Last updated: 2 November 2026</strong></p>
-<p>Clap Alert (shown on Google Play as Clap Alert: Find My Phone) is an Android app that helps you find your phone: while Clap mode or Whistle mode is on, it listens for a clap or a whistle and then plays a loud alert, vibrates and blinks the flashlight. This page explains what information the app handles, why, and what choices you have. It applies to the app with package com.clapalert.findmyphone, published on Google Play by Billionweb.</p>
+<p><strong>Last updated: 12 December 2026</strong></p>
+<p>Clap Alert (shown on Google Play as Clap Alert: Find My Phone) is an Android app that helps you find your phone: while Clap mode or Whistle mode is on, it listens for a clap or a whistle and then plays a loud alert, vibrates and blinks the flashlight. It also has an anti theft alarm that rings when the phone is moved. This page explains what information the app handles, why, and what choices you have. It applies to the app with package com.clapalert.findmyphone, published on Google Play by Billionweb.</p>
 
 <h2>The short version</h2>
 <ul>
 <li><strong>Audio is never recorded.</strong> The microphone is used only to notice a clap or a whistle. Sound is checked in real time in the phone's memory, a few milliseconds at a time, and is then thrown away. It is never saved, never sent to us and never shared with anyone.</li>
-<li><strong>The microphone is on only when you turn detection on.</strong> While it is on, an ongoing notification shows it, and you can stop it at any time with the Stop button.</li>
+<li><strong>The microphone is on only when you turn detection on.</strong> The anti theft alarm turns detection on too. While detection is on, an ongoing notification shows it, and you can turn it off at any time in the app.</li>
+<li><strong>The motion sensor is read only while the anti theft alarm is on.</strong> It is checked on your phone to notice that the phone was moved. Motion data is never saved and never sent anywhere.</li>
 <li><strong>No speech recognition.</strong> The app does not listen to, understand or store what anyone says.</li>
 <li><strong>No camera, no photos, no files, no contacts, no location.</strong> The flashlight is switched on through Android's torch setting only. The app has no camera permission and never takes photos or video.</li>
 <li><strong>There is no account.</strong> You never sign in, and we never ask for your name, email address or phone number.</li>
@@ -73,21 +74,24 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 3px solid #E8336A;
 <h2>How the microphone is used</h2>
 <p>This is the most important part of this policy, so here it is in full.</p>
 <ul>
-<li><strong>When.</strong> The app uses the microphone only while you have Clap mode or Whistle mode turned on. When you tap Stop, in the app or in the notification, the microphone is released.</li>
+<li><strong>When.</strong> The app uses the microphone only while you have Clap mode, Whistle mode or the anti theft alarm turned on. The anti theft alarm works together with detection: while it is on, the app also keeps listening for your clap or whistle. When you turn detection off, in the app or with the Stop button in the notification, the microphone is released.</li>
 <li><strong>How.</strong> The app reads a few milliseconds of sound at a time and checks it, in memory on your phone, for the sharp pattern of a clap or the steady tone of a whistle. Each small piece of sound is discarded as soon as it has been checked.</li>
 <li><strong>What never happens.</strong> Audio is never recorded, never written to a file, never uploaded, never sent to us or to any third party, and never used for speech recognition or to identify anyone. Analytics, crash reports and ads never contain audio.</li>
 <li><strong>What you can see.</strong> While detection is on, Android shows an ongoing notification and its own microphone indicator, so you always know the microphone is in use.</li>
 </ul>
 
+<h2>How the anti theft alarm works</h2>
+<p>While you have the anti theft alarm on, the app reads the phone's motion sensor (accelerometer) to notice that the phone was moved, and then rings loudly. The readings are checked in memory on your phone and thrown away. They are never saved, never sent to us and never shared with anyone. When you turn the anti theft alarm off, or stop it while it rings, the app stops reading the sensor.</p>
+
 <h2>Detection with the screen off</h2>
-<p>So that it can still hear you when the phone is locked, detection runs as an Android foreground service of the microphone type. This service always shows an ongoing notification with a Stop button. Detection keeps running until you tap Stop. It does not start by itself.</p>
+<p>So that it can still hear you when the phone is locked, detection runs as an Android foreground service of the microphone type. This service always shows an ongoing notification. The notification has a Stop button. While the anti theft alarm is on, that button asks you to unlock the phone first, and on Android 11 and older there is no button, so you turn it off in the app. Detection keeps running until you turn it off. It does not start by itself.</p>
 
 <h2>Permissions</h2>
 <div class="tablewrap"><table>
 <tr><th>Permission</th><th>Why the app needs it</th></tr>
-<tr><td>Microphone</td><td>To notice a clap or a whistle while detection is on. Sound is checked in memory and never recorded, saved or sent anywhere.</td></tr>
-<tr><td>Foreground service and foreground service (microphone)</td><td>To keep detection running while the screen is off, with an ongoing notification that shows the microphone is in use.</td></tr>
-<tr><td>Notifications (Android 13 and later)</td><td>To show the ongoing detection notice and the Stop button for a ringing alert.</td></tr>
+<tr><td>Microphone</td><td>To notice a clap or a whistle while detection is on, also while the anti theft alarm is on. Sound is checked in memory and never recorded, saved or sent anywhere.</td></tr>
+<tr><td>Foreground service and foreground service (microphone)</td><td>To keep detection and the anti theft alarm running while the screen is off, with an ongoing notification that shows the microphone is in use.</td></tr>
+<tr><td>Notifications (Android 13 and later)</td><td>To show the ongoing detection notice and the notice of a ringing alert.</td></tr>
 <tr><td>Vibrate</td><td>To vibrate the phone when an alert fires, if you have vibration turned on.</td></tr>
 <tr><td>Flashlight</td><td>To blink the flashlight when an alert fires, if you have it turned on. This uses Android's torch setting only. The app has no camera permission and does not take photos or video.</td></tr>
 <tr><td>Run at startup</td><td>Only to show a notice after your phone restarts or the app updates, if detection was on, so you can turn it back on with one tap. The app does not listen until you do.</td></tr>
@@ -97,17 +101,17 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 3px solid #E8336A;
 </table></div>
 
 <h2>Information that stays on your device</h2>
-<p>Your alert settings (sound, volume, alert length, vibration, flashlight and sensitivity), your chosen mode and your language are stored only in the app's private storage on your device. The alert history, a list of when alerts fired, holds only the date and time of each alert. None of this is stored on a server, sent to us or shared with anyone. If you contact support from the app, your own email app opens and you decide what to send us.</p>
+<p>Your alert settings (sound, volume, alert length, vibration, flashlight and sensitivity), your chosen mode and your language are stored only in the app's private storage on your device. The alert history, a list of when alerts fired, holds only the date and time of each alert and what set it off (a clap, a whistle or the anti theft alarm). None of this is stored on a server, sent to us or shared with anyone. If you contact support from the app, your own email app opens and you decide what to send us.</p>
 
 <h2>Information collected by services we use</h2>
 <div class="tablewrap"><table>
 <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
-<tr><td>Google Firebase Analytics</td><td>App events such as opening the app, turning detection on or off, an alert being triggered, switching between Clap and Whistle mode, changing a setting, whether the subscription screen was shown, and the purchase result; an app instance identifier; device model, Android version, language and approximate country; and, where you consent or consent is not required, the advertising identifier.</td><td>To understand which features are used, to improve detection and the app, and to measure which of our ads lead to installs and subscriptions.</td></tr>
+<tr><td>Google Firebase Analytics</td><td>App events such as opening the app, turning detection or the anti theft alarm on or off, an alert being triggered, switching between Clap and Whistle mode, changing a setting, whether the subscription screen was shown, and the purchase result; an app instance identifier; device model, Android version, language and approximate country; and, where you consent or consent is not required, the advertising identifier.</td><td>To understand which features are used, to improve detection and the app, and to measure which of our ads lead to installs and subscriptions.</td></tr>
 <tr><td>Google Firebase Crashlytics</td><td>Crash reports: the stack trace, device model, Android version, app version and an installation identifier.</td><td>To find and fix crashes.</td></tr>
-<tr><td>Google AdMob and the Google User Messaging Platform</td><td>The advertising identifier, IP address, device and app information, ad interactions, and your consent choice.</td><td>To show banner and full screen ads in the free version, to limit how often they appear, to prevent fraud, and to record your consent choice.</td></tr>
+<tr><td>Google AdMob and the Google User Messaging Platform</td><td>The advertising identifier, IP address, device and app information, ad interactions, and your consent choice.</td><td>To show banner, native and full screen ads in the free version, to limit how often they appear, to prevent fraud, and to record your consent choice.</td></tr>
 <tr><td>Google Play Billing</td><td>Your purchase and subscription status. Payment details stay with Google.</td><td>To unlock Premium and to restore it on a new device.</td></tr>
 </table></div>
-<p>Analytics events and crash reports never contain audio or anything said near your phone. Test builds of the app send no analytics and no crash reports.</p>
+<p>Analytics events and crash reports never contain audio, motion data or anything said near your phone. Test builds of the app send no analytics and no crash reports.</p>
 <p>These services are provided by Google and process data under Google's own terms. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
 <h2>Advertising and your consent choices</h2>
